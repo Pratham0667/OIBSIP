@@ -6,11 +6,9 @@ This project was created as part of the **Oasis Infobyte Web Development & Desig
 
 ---
 
-## 🚀 Live Preview
+# 🌐 Live Demo
 
-
-
-link :
+https://pratham0667.github.io/OIBSIP/WebDev-L1-LandingPage/
 
 
 ---
