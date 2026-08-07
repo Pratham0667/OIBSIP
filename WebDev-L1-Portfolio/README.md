@@ -1,7 +1,12 @@
 # Pratham Pai — Personal Portfolio
 
 A single-page personal portfolio built with plain HTML5, CSS3, and a touch of vanilla JavaScript. No frameworks, no build step — open `index.html` and it runs.
+--- 
+### Live Demo :
+  > [Pratham Pai](https://pratham0667.github.io/OIBSIP/WebDev-L1-Portfolio/)
 
+
+---
 ## Live sections
 
 - **Hero** — name, role, one-line pitch, primary CTAs
