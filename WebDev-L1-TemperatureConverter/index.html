@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Temp  Converter</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="page">
+  <p class="eyebrow"> Thermal Data</p>
+  <h1>Temperature Converter</h1>
+
+  <div class="card">
+    <div class="input-row">
+      <label for="temp-value">Value</label>
+      <input
+        type="text"
+        id="temp-value"
+        inputmode="decimal"
+        placeholder="e.g. 21"
+        autocomplete="off"
+        aria-describedby="input-error"
+      >
+      <div class="error-text" id="input-error"></div>
+    </div>
+
+    <div class="input-row" style="margin-bottom: 0;">
+      <label id="unit-group-label">Input unit</label>
+      <div class="segmented" role="radiogroup" aria-labelledby="unit-group-label">
+        <input type="radio" name="unit" id="unit-c" value="C" checked>
+        <label for="unit-c">°C</label>
+
+        <input type="radio" name="unit" id="unit-f" value="F">
+        <label for="unit-f">°F</label>
+
+        <input type="radio" name="unit" id="unit-k" value="K">
+        <label for="unit-k">K</label>
+      </div>
+    </div>
+
+    <button class="convert" id="convert-btn" type="button">Convert</button>
+
+    <div class="banner" id="abs-zero-banner"></div>
+
+    <div class="results" id="results" aria-live="polite"></div>
+  </div>
+
+  <p class="footer-note">Absolute zero: −273.15°C · −459.67°F · 0K</p>
+</div>
+
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
