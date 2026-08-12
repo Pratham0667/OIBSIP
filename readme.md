@@ -12,7 +12,7 @@ This repository contains the projects completed by me as part of the **Oasis Inf
 
 - ✅ Task 1 – Landing Page
 - ✅ Task 2 – Personal Portfolio
-- ⏳ Task 3 – Temperature Converter
+- ✅ Task 3 – Temperature Converter
 
 ## Repository Structure
 
