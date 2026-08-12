@@ -6,7 +6,7 @@ The application allows users to enter a temperature in Celsius, Fahrenheit, or K
 
 ## Live Demo
 
- deployed project URL here:
+ deployed project URL here: [Temperature Converter](https://pratham0667.github.io/OIBSIP/WebDev-L1-TemperatureConverter/])
 
 
 
